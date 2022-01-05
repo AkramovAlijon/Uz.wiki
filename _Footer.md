@@ -1,0 +1,1 @@
+Assalomu alaykum mening ismim Alijon Akramov 2001 yilda Andujon viloyatining shaxrixon tumanida tug'ilganman.
